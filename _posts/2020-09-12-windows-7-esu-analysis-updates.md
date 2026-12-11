@@ -77,3 +77,8 @@ These files can all be found on GitHub [here](https://github.com/HackAndPwn/Wind
 * Replaced December 2025 Manifest, Components Registry Key, and SideBySide Registry Key (6.1.7602.28064) with January 2026 (6.1.7602.28117) (x64 only).
 
 For previous updates to this post, see [Windows 7 ESU Analysis Updates Changelog](https://hackandpwn.com/windows-7-esu-analysis-updates-changelog/).
+
+<!-- servicing-archive-2026-12-10 -->
+### Historical package and analysis archive — December 10, 2026
+
+[Browse the Windows servicing research archive](/windows-servicing-archive/) for all 113 retained analysis folders, 491 export files, and 514 MSU download entries. Links are pinned to published Git commits and include sizes and SHA-256 hashes, allowing historical packages to be cited after the current download set changes. Archival inclusion does not establish compatibility; the working Windows 8.1 package set is unchanged.

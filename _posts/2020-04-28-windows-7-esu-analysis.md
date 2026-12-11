@@ -200,3 +200,8 @@ The various files and registry keys used as part of this analysis have been uplo
 > [SideBySide Registry Key x64](https://github.com/HackAndPwn/Windows-7-ESU-Analysis/raw/master/2019_10/SideBySideRegistryKey_x64.reg)
 >
 > [SideBySide Registry Key x86](https://github.com/HackAndPwn/Windows-7-ESU-Analysis/raw/master/2019_10/SideBySideRegistryKey_x86.reg)
+
+<!-- servicing-archive-2026-12-10 -->
+### Historical package and analysis archive — December 10, 2026
+
+[Browse the Windows servicing research archive](/windows-servicing-archive/) for all 113 retained analysis folders, 491 export files, and 514 MSU download entries. Links are pinned to published Git commits and include sizes and SHA-256 hashes, allowing historical packages to be cited after the current download set changes. Archival inclusion does not establish compatibility; the working Windows 8.1 package set is unchanged.
