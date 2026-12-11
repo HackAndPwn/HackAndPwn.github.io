@@ -664,3 +664,8 @@ Verification fetched each export in full and matched its hash. MSU checks verifi
 ### Preserving references
 
 Keep the archived commits reachable and retain their remote Git LFS objects when removing superseded packages from the current download set. Historical `Archive/**` MSUs are excluded from automatic Git LFS fetching by repository policy; use the direct links above to retrieve individual packages without downloading the entire archive.
+
+<!-- current-head-cleanup-2026-12-11 -->
+### Current-branch package cleanup
+
+On December 11, 2026, 166 superseded MSU entries were removed from the current package branches. The download links in this archive remain pinned to their earlier commits. Monthly exports, the working Win8.1 set, protected ZIPs, unique/conditional supplements and experimental candidates remain preserved.
